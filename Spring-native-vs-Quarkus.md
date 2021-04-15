@@ -23,6 +23,8 @@ Quarkus achieves it in following ways:
 
 ## Spring- native:
 
+Current version of Spring Native 0.9.1 is designed to be used with Spring Boot 2.4.4
+
 Spring Native provides support for compiling Spring applications to native executables using the GraalVM native-image compiler. Using native image provides key advantages, such as instant startup, instant peak performance, and reduced memory consumption. But there are some disadvantages like it is a heavy process that is slower than a regular application. A native image has fewer runtime optimizations after warmup. Finally, it is less mature than the JVM with some different behaviors.
 
 Difference in regular JVM vs GraalVM:
