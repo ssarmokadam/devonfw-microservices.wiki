@@ -43,6 +43,14 @@ Difference in regular JVM vs GraalVM:
 
 * There are some [limitations](https://github.com/oracle/graal/blob/master/substratevm/Limitations.md) around some aspects of Java applications that are not fully supported.
 
+## Build time and start time for apps:
+
+| component| Build time | Start time |
+| ----------- | ----------- | ----------- |
+| Spring native | 19.615s | 2.913s |
+| Quarkus | 52.818s | 0.802s |
+
+
 
 
 
