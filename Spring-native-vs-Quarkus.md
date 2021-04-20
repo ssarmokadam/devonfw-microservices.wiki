@@ -54,7 +54,7 @@ Difference in regular JVM vs GraalVM:
 
 TODO
 
-## Considering Java best practices: 
+## Considering devonfw best practices: 
 
 TODO
 
