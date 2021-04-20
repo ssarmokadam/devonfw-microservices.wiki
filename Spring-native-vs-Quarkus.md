@@ -1,6 +1,6 @@
 # Spring native vs Quarkus
 
-Nowadays it is very common to write and application and deploy it to cloud. Serverless and FaaS has become very popular. To deploy a Java application in latest cloud environment there are lot of challenges but major problem faced by developers is, memory footprint and startup time required for Java application. With introduction of framework like micronaut and microprofile java processes are getting faster and lightweight. In similar context Spring has introduced **Spring-native Beta version** and also Red Hat has introduced a new framework called **Quarkus**. This document aims at discussing pros and cons of this two framework and which is more suitable with devonfw and why?
+Nowadays it is very common to write and application and deploy it to cloud. Serverless and FaaS has become very popular. To deploy a Java application in latest cloud environment there are lot of challenges but major problem faced by developers is, memory footprint and startup time required for Java application. With introduction of framework like micronaut and microprofile java processes are getting faster and lightweight. In similar context Spring has introduced **Spring-native Beta version** and also Red Hat has introduced a new framework called **Quarkus**. This document aims at discussing pros and cons of this two frameworks and which is more suitable with devonfw and why?
 
 ## Quarkus
 
@@ -49,6 +49,19 @@ Difference in regular JVM vs GraalVM:
 | ----------- | ----------- | ----------- |
 | Spring native | 19.615s | 2.913s |
 | Quarkus | 52.818s | 0.802s |
+
+## Memory footprints:
+
+TODO
+
+## Considering Java best practices: 
+
+TODO
+
+## Conclusion:
+
+To summarize , quarkus is a framework with a container first philosophy. It is tailored for OpenJDK HotSpot and GraalVM. Whereas spring started for java application and with spring-native it is adding support for compiling Spring applications to native images with GraalVM in order to provide a new way to deploy Spring applications. As philosophy both framework started are opposite, it seems quarkus is better in two points startup time and memory footprint. But let's not forget the cons, as we know some features of JVM mentioned [here](https://github.com/oracle/graal/blob/master/substratevm/Limitations.md) could not work (yet/easily) in native executable binaries. 
+Projects starting as greenfield and mainly focusing on microservices or cloud can use quarkus as it is better suitable for their requirement. Projects which are brownfield using spring as their main technology, they have a chance to use spring-native to improve their performance.
 
 
 
